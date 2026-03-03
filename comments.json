@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "author": "Jan",
+    "comment": "  CHYBA DZIAA!",
+    "date": "2026-01-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "author": "asd",
+    "comment": "asdas",
+    "date": "2026-03-03T14:21:49.843Z"
+  },
+  {
+    "id": 3,
+    "author": "фіс",
+    "comment": "іфс",
+    "date": "2026-03-03T14:25:29.195Z"
+  }
+]
